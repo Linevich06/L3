@@ -1,0 +1,24 @@
+﻿# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradlew.bat
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Конфиг приложения
+app.properties
+
+# Примеры данных и шаблонов (не коммитим)
+templates/
+data/
+
+# Временные файлы
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
